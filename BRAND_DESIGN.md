@@ -5,7 +5,7 @@ Single source of truth for the visual identity. Tokens below mirror [src/app/glo
 ## Principles
 - **60 / 30 / 10.** Burnt Sienna dominates, Cream Linen supports, Royal Teal accents.
 - **Obsidian Black text** everywhere, in tone-shades, except on teal fills (cream text).
-- **Bold display, quiet body.** Bricolage Grotesque for headlines, Inter for everything else.
+- **Bold display, quiet body.** Geist for headlines and body, separated by weight and size. Geist Mono for numbers and labels.
 - **Generous space, smooth motion.** 8pt spacing, fluid type, eased animation.
 - **Accessible by default.** Visible focus rings, reduced-motion support, AA contrast.
 
@@ -64,8 +64,9 @@ Guidelines
 
 | Role | Font | Variable | Notes |
 |---|---|---|---|
-| Display / headings | **Bricolage Grotesque** | `--font-display` (`.font-display`) | Tight, bold, large |
-| Body / UI | **Inter** | `--font-sans` | Default on `body`, line-height 1.6 |
+| Display / headings | **Geist** | `--font-display` (`.font-display`) | Tight, bold, large |
+| Body / UI | **Geist** | `--font-sans` | Default on `body`, line-height 1.6 |
+| Numbers / labels | **Geist Mono** | `--font-mono` (`.font-mono`) | Prices, step numbers, small labels |
 | Accent (special use) | **Black Ops One** | `--font-black-ops-one` | Loaded in layout; use only for deliberate stylistic moments |
 
 Fluid scale (`clamp`-based)
@@ -119,7 +120,7 @@ Rules
 - Minimum touch target 44×44px.
 
 ## Do / Don't
-- ✅ Sienna base, cream bands, teal accents, obsidian text, large Bricolage Grotesque headlines.
+- ✅ Sienna base, cream bands, teal accents, obsidian text, large Geist headlines.
 - ✅ Use tokens (`bg-surface`, `text-muted`, `border-border`) rather than raw hex.
 - ❌ Don't use pure white or pure black, or any hue outside the four families.
 - ❌ Don't use Black Ops One for body or UI text.

@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from 'next'
-import { Inter, Bricolage_Grotesque, Black_Ops_One } from 'next/font/google'
+import { Geist, Geist_Mono, Black_Ops_One } from 'next/font/google'
 import './globals.css'
 import { SmoothScrollProvider } from '@/components/providers/SmoothScrollProvider'
 import { ClientEffects } from '@/components/providers/ClientEffects'
@@ -8,16 +8,16 @@ import { AnalyticsScripts } from '@/components/AnalyticsScripts'
 import { SpeedInsights } from '@vercel/speed-insights/next'
 import { Analytics } from '@vercel/analytics/next'
 
-const inter = Inter({
+// Variable font: one file covers body and every heading weight (100 to 900).
+const geistSans = Geist({
   subsets: ['latin'],
-  variable: '--font-inter',
+  variable: '--font-geist-sans',
   display: 'swap',
 })
 
-// Variable font: one file covers every heading weight (200 to 800).
-const display = Bricolage_Grotesque({
+const geistMono = Geist_Mono({
   subsets: ['latin'],
-  variable: '--font-display-face',
+  variable: '--font-geist-mono',
   display: 'swap',
 })
 
@@ -94,7 +94,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" suppressHydrationWarning className={`${inter.variable} ${display.variable} ${blackOpsOne.variable}`}>
+    <html lang="en" suppressHydrationWarning className={`${geistSans.variable} ${geistMono.variable} ${blackOpsOne.variable}`}>
       <head>
         {/* Skip the intro for returning visitors before first paint */}
         <script
