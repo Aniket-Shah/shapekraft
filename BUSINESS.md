@@ -76,7 +76,7 @@ Customer segments, industries and personas beyond this: **TBD**
 The Featured Work section exists in code but is switched off until there are case studies. Case studies, testimonials, client logos: **TBD**
 
 ## 8. Brand
-Burnt Sienna / Cream Linen / Royal Teal, Obsidian text, Syne + Inter. See [BRAND_DESIGN.md](BRAND_DESIGN.md).
+Burnt Sienna / Cream Linen / Royal Teal, Obsidian text, Geist + Geist Mono. See [BRAND_DESIGN.md](BRAND_DESIGN.md).
 
 ## 9. Channels and operations
 - **Lead capture:** email (mailto), quote builder, WhatsApp

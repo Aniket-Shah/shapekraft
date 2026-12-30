@@ -66,7 +66,14 @@ export function SplitText({
       {/* Real text for screen readers and crawlers; the per-letter spans are visual only */}
       <span className="sr-only">{text}</span>
       {words.map((word, wi) => (
-        <span key={wi} className="inline-block overflow-hidden" style={{ whiteSpace: 'nowrap' }} aria-hidden="true">
+        // Padding extends the mask so descenders (g, y, p) aren't clipped; the
+        // matching negative margin keeps the layout unchanged.
+        <span
+          key={wi}
+          className="inline-block overflow-hidden"
+          style={{ whiteSpace: 'nowrap', paddingBottom: '0.2em', marginBottom: '-0.2em' }}
+          aria-hidden="true"
+        >
           {word.split('').map((char, ci) => (
             <span key={ci} className="char inline-block" style={{ opacity: 0 }}>
               {char}

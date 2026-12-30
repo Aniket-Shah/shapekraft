@@ -101,13 +101,15 @@ export function HugeTextScroll() {
                   color: row.isAccent
                     ? 'var(--color-accent)'
                     : i % 2 === 0
-                      ? 'transparent'
+                      ? 'var(--color-bg)'
                       : 'rgba(11,11,15,0.08)',
                   WebkitTextStroke: row.isAccent
                     ? 'none'
                     : i % 2 === 0
-                      ? '1px rgba(11,11,15,0.35)'
+                      ? '2px rgba(11,11,15,0.35)'
                       : 'none',
+                  // Fill over stroke: hides the overlapping contours inside Geist's glyphs.
+                  paintOrder: 'stroke fill',
                 }}
                 aria-hidden="true"
               >
